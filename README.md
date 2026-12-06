@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="Khaloda News cover" width="100%" />
+<img src="assets/News-App-cover-rounded.png" alt="Khaloda News cover" width="100%" />
 
 # Khaloda News
 
